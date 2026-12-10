@@ -1,360 +1,145 @@
-
 <div align="center">
-
-# 👨‍💻 Omar Yesid Fonseca Quiroga
-
-### 🚀 Software Engineering | Backend · Cloud · AI Integration
-
-**Ingeniería de Software · Sistemas Empresariales · Automatización Inteligente**
-
-![Backend](https://img.shields.io/badge/Backend-Engineering-2563EB?style=for-the-badge)
-![Software](https://img.shields.io/badge/Software-Development-0891B2?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI--Assisted-Development-7C3AED?style=for-the-badge)
-![Business](https://img.shields.io/badge/Business-Automation-059669?style=for-the-badge)
-
-**[💼 LinkedIn](https://www.linkedin.com/in/omaryesidfonseca/) · [💻 Repositorios](https://github.com/omar-fonseca) · [📩 Contacto](mailto:omaryesidfonseca1996@gmail.com)**
-
----
-
-### Transformando necesidades empresariales en soluciones de software.
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="header-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="header-light.png">
+    <img alt="Omar Yesid Fonseca Quiroga. Backend & Full Stack Development, Software Engineering, Software Architecture, AI Integration. Tecnólogo en Análisis y Desarrollo de Software (SENA) y estudiante de Ingeniería de Software en etapa final. Bogotá, Colombia." src="header-light.png" width="100%">
+  </picture>
 </div>
 
-## 🎯 Perfil profesional
+<p align="center">
+  <b>Backend &amp; Full Stack Development | Software Engineering | Software Architecture | AI Integration</b>
+</p>
 
-**Tecnólogo en Análisis y Desarrollo de Software** y estudiante del último semestre de **Ingeniería de Software**
+<p align="center">
+  <a href="https://www.linkedin.com/in/omaryesidfonseca/"><b>LinkedIn</b></a> ·
+  <a href="#portfolio">Portfolio</a> ·
+  <a href="#ai-assisted-development">AI-assisted development</a> ·
+  <a href="#stack">Stack</a> ·
+  <a href="#education--certifications">Education</a>
+</p>
 
-Desarrollo aplicaciones web y soluciones orientadas a procesos empresariales, con enfoque en **Backend, APIs REST, bases de datos, arquitectura modular y reglas de negocio**.
+## About
 
-Mi experiencia en análisis operacional y mejora continua me ha permitido comprender que el desarrollo de software no comienza escribiendo código: comienza identificando un problema, comprendiendo el negocio y definiendo cómo resolverlo.
+> **Transformo problemas empresariales y necesidades reales en soluciones digitales mediante ingeniería de software, arquitectura, automatización e inteligencia artificial.**
 
-Actualmente fortalezco mis competencias en **ingeniería de software, cloud, seguridad, automatización e integración de inteligencia artificial**.
+Soy **Tecnólogo en Análisis y Desarrollo de Software (SENA)** y estudiante de **Ingeniería de Software** en etapa final. Mi perfil es el de un desarrollador backend y full stack de nivel junior, con criterio de ingeniería.
 
-También utilizo asistentes y flujos de desarrollo con agentes IA para apoyar tareas de implementación, documentación y revisión, manteniendo controles humanos sobre los cambios.
+Vengo del mundo operativo: caja, facturación, conciliaciones, inventarios, análisis de datos y excelencia operacional. Por eso empiezo por entender el proceso antes de elegir la tecnología.
 
-> **Mi enfoque de ingeniería:** Requisitos → Diseño → Implementación → Seguridad → Pruebas → Mejora continua.
+**Proceso → problema → requisitos verificables → diseño → código y pruebas → mejora.**
 
----
+Una regla de negocio explícita se puede probar; una regla escondida en el código es mucho más difícil de verificar. Ese es el centro de mi enfoque.
 
-## ⚡ Ecosistema tecnológico
+## Portfolio
 
-### 🏗️ Backend y lenguajes
+### KORE Station — *Enterprise Software · Active Development*
 
-<div align="center">
+Plataforma para estaciones de servicio, pensada para centralizar registros operativos, conciliaciones y autorizaciones. Nació de necesidades reales que identifiqué como auxiliar administrativo y contable (2021–2024). Es mi proyecto propio de software empresarial. **Proyecto privado en desarrollo:** no publico código ni documentación; hay demostración técnica bajo solicitud.
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,js,ts,py" alt="Node.js, Express, JavaScript, TypeScript y Python" />
+```mermaid
+flowchart LR
+    P["<b>Prototipo previo</b><br/>implementado"] --> R["<b>Etapa actual</b><br/>recuperación y<br/>estabilización"]
+    R -.-> T["<b>Arquitectura objetivo</b><br/>en construcción"]
+    classDef done fill:#BFEDE8,stroke:#0B7A71,stroke-width:2px,color:#14232F;
+    classDef now fill:#FFFFFF,stroke:#0E4D64,stroke-width:2px,color:#14232F;
+    classDef plan fill:#F3F6F8,stroke:#51606E,stroke-width:2px,stroke-dasharray:6 4,color:#14232F;
+    class P done;
+    class R now;
+    class T plan;
+```
 
-**Node.js · Express · JavaScript · TypeScript · Python**
-
-</div>
-
-### 🎨 Frontend y experiencias digitales
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,astro,vite,tailwind,html,css" alt="React, Astro, Vite, Tailwind CSS, HTML y CSS" />
-
-**React · Astro · Vite · Tailwind CSS · HTML5 · CSS3**
-
-</div>
-
-### 🗄️ Bases de datos y servicios
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase" alt="PostgreSQL, MongoDB y Supabase" />
-
-**PostgreSQL · MongoDB · Supabase**
-
-</div>
-
-### ☁️ Despliegue, desarrollo y pruebas
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cloudflare,vercel,git,github,jest,vscode" alt="Cloudflare, Vercel, Git, GitHub, Jest y VS Code" />
-
-**Cloudflare · Vercel · Git · GitHub · Jest · VS Code**
-
-</div>
-
-### 🤖 Desarrollo asistido por IA
-
-![Cursor](https://img.shields.io/badge/Cursor-AI_Assisted_Development-24292F?style=flat-square)
-![Codex](https://img.shields.io/badge/OpenAI_Codex-Code_Review-412991?style=flat-square)
-![Agents](https://img.shields.io/badge/AI_Agents-Orchestration_Workflows-7C3AED?style=flat-square)
-
-Utilizo herramientas de inteligencia artificial para apoyar la programación, revisión de código, documentación y coordinación de tareas de desarrollo.
-
-**En aprendizaje y profundización:** Docker, AWS, integración de LLMs mediante APIs, RAG, agentes autónomos y observabilidad.
-
----
-
-## 🧩 Ingeniería, arquitectura y calidad
-
-El desarrollo de software requiere comprender el dominio del problema, definir responsabilidades técnicas y verificar que cada implementación cumple los requisitos establecidos.
-
-### 🏛️ Metodologías y prácticas
-
-![SDD](https://img.shields.io/badge/SDD-Specification_Driven-2563EB?style=flat-square)
-![DDD](https://img.shields.io/badge/DDD-Domain_Driven-7C3AED?style=flat-square)
-![TDD](https://img.shields.io/badge/TDD-Test_Driven-16A34A?style=flat-square)
-![SOLID](https://img.shields.io/badge/SOLID-Design_Principles-0891B2?style=flat-square)
-![REST](https://img.shields.io/badge/REST-API_Design-EA580C?style=flat-square)
-
-Aplico y estudio progresivamente prácticas de especificación de requisitos, modelado del dominio, diseño modular, pruebas y revisión de código, adaptándolas a las necesidades de cada proyecto.
-
-### 🔎 Cinco controles de ingeniería
-
-| Control | Objetivo |
+| Estado | Contenido |
 |---|---|
-| 📋 Requisitos | Definir necesidades y criterios de aceptación |
-| 🧠 Lógica de negocio | Modelar reglas, restricciones y excepciones |
-| 🔐 Seguridad | Proteger datos, validar entradas y controlar permisos |
-| 🧪 Pruebas | Verificar funcionamiento y prevenir regresiones |
-| 🛠️ Calidad | Facilitar mantenimiento, evolución y comprensión |
+| **Prototipo previo** | Arquitectura por capas, JWT, RBAC, middleware, validaciones y pruebas de backend con Jest y Supertest. |
+| **Etapa actual** | Recuperación, reestructuración y estabilización: reglas de negocio explícitas, separación de responsabilidades, modelado de datos, seguridad y pruebas. |
+| **Arquitectura objetivo (en construcción)** | Monolito modular, Clean Architecture, DDD, TypeScript, PostgreSQL y aislamiento multiempresa. |
+| **Funcionalidades previstas** | Turnos, ventas, caja, cierres, conciliaciones, usuarios y permisos, gestión documental. |
 
-### 🔄 Ciclo de desarrollo de software
+### URB Street — *Full Stack Web Application*
 
-<div align="center">
+Catálogo comercial para un negocio de ropa urbana, **entregado a un cliente y desplegado**. Incluye ocho categorías, gestión de productos e imágenes por parte del cliente y contacto por WhatsApp. Proyecto freelance, agosto–septiembre de 2026.
 
-**🔎 Análisis → 📋 Requisitos → 🏗️ Diseño → 💻 Desarrollo**
+**Stack:** React · TypeScript · Vite · Tailwind CSS · Supabase (PostgreSQL) · Cloudflare  
+**Enlaces:** [Demo](https://urb-street.urb-street1142.workers.dev) · [Repository](https://github.com/omar-fonseca/urb-street)
 
-⬇️
+### OPEX LÍDER — *Interactive Digital Book*
 
-**🧪 Pruebas → 🔐 Seguridad → 🚀 Entrega → 📈 Mejora continua**
+Libro digital sobre liderazgo y excelencia operacional, con visualizaciones interactivas 3D. Desplegado y en evolución (2026). Tiene integración continua con auditoría de dependencias y pruebas de regresión en navegador.
 
-</div>
+**Stack:** Astro · TypeScript · CSS · GitHub Actions · Playwright  
+**Enlaces:** [Demo](https://opex-lider.devbox1000.workers.dev) · [Repository](https://github.com/omar-fonseca/opex-lider)
 
-**Enfoque:** transformar necesidades de negocio en soluciones funcionales mediante diseño técnico, implementación, pruebas y evolución continua.
+### Autolavado Ops — *Backend Engineering & CI/CD Practice Project*
 
----
+Proyecto personal de práctica para aprender a construir y operar un backend de forma reproducible. **No es un sistema en producción ni un producto para un cliente.**
 
-## 🔀 Control de versiones, Git y CI/CD
+- API REST con Node.js y Express sobre MySQL.
+- Migraciones de base de datos versionadas.
+- Usuarios de base de datos con privilegios mínimos.
+- Docker Compose con *healthchecks* y contenedor que no se ejecuta como root.
+- GitHub Actions que levanta el entorno y verifica un endpoint de la API.
+- Pruebas de integración de la API incluidas en el repositorio; el pipeline no las ejecuta.
+- Jenkinsfile incluido en el repositorio.
 
-<div align="center">
+**Stack:** Node.js · Express · MySQL · Docker Compose · GitHub Actions · Jenkins  
+**Enlace:** [Repository](https://github.com/omar-fonseca/autolavado-ci)
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,cloudflare,vercel" alt="Git, GitHub, GitHub Actions, Cloudflare y Vercel" />
+## AI-Assisted Development
 
-**Git · GitHub · GitHub Actions · Cloudflare · Vercel**
+Uso la inteligencia artificial como herramienta de ingeniería, no como sustituto del criterio. Mi enfoque es la **integración aplicada** de IA al desarrollo de software, no la investigación de modelos.
 
-![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white)
-![Branches](https://img.shields.io/badge/Feature-Branches-2563EB?style=flat-square)
-![PR](https://img.shields.io/badge/Pull_Requests-Code_Review-7C3AED?style=flat-square)
-![CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![CD](https://img.shields.io/badge/CD-Cloud_Deployment-0891B2?style=flat-square)
+- **Agentes:** trabajo con Cursor, Claude Code, Google Antigravity y Grok para implementación, documentación y revisión.
+- **Skills y reglas de proyecto:** defino instrucciones y límites por proyecto para que el agente trabaje con contexto y criterios claros.
+- **Revisión humana:** cada cambio se revisa y se verifica antes de integrarlo.
+- **Documentación:** registro decisiones, alcance y estado real del proyecto.
 
-</div>
+## Stack
 
-### ⚙️ Gestión del ciclo de desarrollo
+Tres grupos, para distinguir lo que **he usado en proyectos o experiencias verificables**, lo que **estoy consolidando como conocimiento de ingeniería** y lo que **estoy aprendiendo**.
 
-Trabajo con repositorios Git, ramas de desarrollo, control de cambios y revisión de código para mantener la trazabilidad de las implementaciones.
+### Applied Technologies
 
-| Práctica | Aplicación |
-|---|---|
-| 🌿 Branching | Ramas por funcionalidad, corrección o experimento |
-| 🔀 Pull Requests | Revisión y control de cambios antes de integrar |
-| 📝 Commits | Historial de modificaciones y evolución del código |
-| 🧪 Continuous Integration | Validación automática de sintaxis y pruebas |
-| ☁️ Deployment | Publicación de aplicaciones en servicios cloud |
-| 🔍 Code Review | Verificación de calidad, seguridad y requisitos |
+- **Backend:** Node.js · Express · JavaScript · TypeScript · APIs REST · middleware
+- **Frontend:** React · Astro · HTML5 · CSS3 · Tailwind CSS · Vite
+- **Persistence & Data:** SQL · PostgreSQL (Supabase) · MySQL · MongoDB · modelado relacional y no relacional · Python · Pandas · Excel avanzado · Power BI · ETL · indicadores KPI
+- **Architecture:** arquitectura por capas · SOLID
+- **DevOps:** Git · GitHub · GitHub Actions (CI) · Docker · Docker Compose
+- **Security:** JWT · RBAC · validación de datos · usuarios de base de datos con privilegios mínimos
+- **Testing:** Jest · Supertest · Playwright · pruebas de integración
+- **AI:** Cursor · Claude Code · Google Antigravity · Grok · agentes, skills y reglas de proyecto · revisión de código asistida por IA
+- **Infrastructure:** despliegue en Cloudflare
 
-### 🚀 Flujo de integración continua
+### Engineering Knowledge
 
-<div align="center">
+- **Architecture:** Clean Architecture · DDD · TDD · monolito modular
+- **Practices:** requisitos verificables · reglas de negocio explícitas
+- **DevOps:** CD (entrega continua)
+- **Security:** fundamentos de ciberseguridad (Google Cybersecurity Professional Certificate)
+- **AI:** formación en inteligencia artificial (Bootcamp de IA, 159 h)
 
-**Feature Branch → Pull Request → CI Checks → Code Review → Merge**
+### Currently Learning
 
-</div>
+- **Architecture & Backend:** microservicios · sistemas distribuidos
+- **DevOps:** Jenkins
+- **Infrastructure:** AWS · Kubernetes · orquestación avanzada
+- **AI:** MCP · RAG · integración de LLM mediante APIs · orquestación de agentes · evaluación de respuestas
 
-**Integración continua (CI):**
+## Education & Certifications
 
-GitHub Actions ejecuta controles automatizados en Library API Lab, incluyendo instalación de dependencias, verificación de sintaxis y pruebas de integración.
+- **Ingeniería de Software** — Politécnico Grancolombiano. Etapa final; último semestre previsto de enero a junio de 2027; grado estimado: septiembre de 2027.
+- **Tecnólogo en Análisis y Desarrollo de Software (ADSO)** — SENA. Graduado en octubre de 2025.
 
-[⚙️ Ver pipeline real de GitHub Actions](https://github.com/omar-fonseca/library-api-lab/blob/main/.github/workflows/ci.yml)
-
-**Despliegue y entrega (CD):**
-
-Experiencia con despliegues web en Cloudflare y uso de Vercel. Los flujos automatizados de despliegue se documentan y validan según la configuración de cada proyecto.
-
-> **Objetivo de ingeniería:** integrar cambios de manera controlada, detectar errores temprano y mantener entregas reproducibles.
-
----
-
-# 🚀 Proyectos de software
-
-## ⛽ KORE Station — Plataforma para estaciones de servicio
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,jest" alt="React, Node.js, Express, MongoDB y Jest" />
-
-</div>
-
-**Problema:** las estaciones de servicio necesitan integrar operaciones administrativas, acceso de usuarios y control de información en un sistema coherente.
-
-**Solución:** evolución de un proyecto académico hacia una aplicación empresarial modular, con frontend React, backend Express, autenticación JWT y autorización basada en roles.
-
-**Ingeniería:** separación de responsabilidades, contratos HTTP, validaciones, pruebas automatizadas y evolución progresiva de la arquitectura.
-
-**Estado:** en desarrollo. El aislamiento multi-tenant, la persistencia PostgreSQL y varios módulos operativos forman parte de su evolución.
-
-🔗 [Repositorio KORE Station](https://github.com/omar-fonseca/full-accounting-system)
-
-📄 [Auditoría técnica documentada](https://github.com/omar-fonseca/full-accounting-system/blob/main/docs/10-project-audit.md)
+| Certificación | Entidad | Año |
+|---|---|---|
+| Google Cybersecurity Professional Certificate (8 cursos) | Google / Coursera | 2025 |
+| Bootcamp de Inteligencia Artificial (159 h) | Talento Tech / MinTIC | 2025 |
+| Desarrollo Web Front-End (60 h) | Universidad de los Andes / TecAlianza | 2025 |
+| Excel intermedio a avanzado (8 h) | Santander Open Academy | 2026 |
+| Análisis Exploratorio de Datos en Python (48 h) | SENA | 2023 |
 
 ---
 
-## 🛍️ URB Street — Catálogo web freelance
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,supabase,cloudflare" alt="React, TypeScript, Vite, Tailwind, Supabase y Cloudflare" />
-
-</div>
-
-**Problema:** un emprendimiento necesitaba mantener actualizado su catálogo comercial sin depender de cambios de programación para cada producto.
-
-**Solución:** catálogo web administrable con ocho categorías, autenticación administrativa, gestión de fotografías y contacto directo por WhatsApp.
-
-**Ingeniería:** integración de Supabase Auth, PostgreSQL, Storage, políticas de acceso, despliegue y control de versiones.
-
-**Estado:** versión funcional documentada. No incluye pagos, carrito ni checkout.
-
-🔗 [Repositorio URB Street](https://github.com/omar-fonseca/urb-street)
-
-📄 [Arquitectura técnica](https://github.com/omar-fonseca/urb-street/blob/main/docs/ARCHITECTURE.md)
-
----
-
-## 📘 OPEX LÍDER — Interactive Digital Book
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=astro,ts,js,html,css,git" alt="Astro, TypeScript, JavaScript, HTML, CSS y Git" />
-
-</div>
-
-**Problema:** el aprendizaje de liderazgo y excelencia operacional suele presentarse mediante contenidos estáticos, difíciles de explorar visualmente.
-
-**Solución:** libro digital interactivo con contenidos editoriales, navegación por capítulos, visualizaciones y experiencias educativas.
-
-**Ingeniería:** desarrollo con Astro, componentes interactivos, organización por módulos, control de versiones y flujos de trabajo asistidos por agentes IA.
-
-**Estado:** evolución funcional y visual en desarrollo, con revisión humana de los cambios.
-
-🔗 [Repositorio OPEX LÍDER](https://github.com/omar-fonseca/opex-lider)
-
----
-
-## 💼 JobTrack API — Seguimiento de postulaciones
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,js,git,github" alt="Node.js, Express, JavaScript, Git y GitHub" />
-
-</div>
-
-**Problema:** organizar postulaciones laborales y su seguimiento de manera estructurada.
-
-**Solución en desarrollo:** API REST para consultar y registrar postulaciones, con validaciones de datos y contratos HTTP.
-
-**Ingeniería:** fundamentos de rutas, controladores, servicios, repositorios, persistencia y manejo de errores.
-
-**Estado:** laboratorio backend. La implementación pública consultada utiliza almacenamiento temporal en memoria; PostgreSQL constituye una evolución pendiente.
-
-🔗 [Repositorio JobTrack API](https://github.com/omar-fonseca/jobtrack-api)
-
----
-
-## 📚 Library API Lab — Laboratorio de ingeniería backend
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,js,github,githubactions" alt="Node.js, JavaScript, GitHub y GitHub Actions" />
-
-</div>
-
-**Problema:** disponer de un entorno controlado para practicar diseño, calidad y mantenimiento de APIs.
-
-**Solución:** API REST de biblioteca ficticia, con filtros, paginación, manejo de respuestas HTTP y documentación técnica.
-
-**Ingeniería:** pruebas de integración, control de versiones, automatización mediante GitHub Actions y registro de decisiones.
-
-**Estado:** laboratorio de aprendizaje y automatización. Algunas contribuciones son realizadas por asistentes IA y se documentan como tales.
-
-🔗 [Repositorio Library API Lab](https://github.com/omar-fonseca/library-api-lab)
-
----
-
-<details>
-<summary><strong>🤖 Desarrollo asistido por agentes IA — Explorar metodología</strong></summary>
-
-### Organización del trabajo
-
-En mis proyectos experimento con agentes especializados para apoyar distintas responsabilidades:
-
-- Análisis de requisitos y reglas de negocio.
-- Diseño de componentes y decisiones de arquitectura.
-- Desarrollo frontend y backend.
-- Revisión de seguridad y calidad.
-- Elaboración y ejecución de pruebas.
-- Documentación, trazabilidad y revisión de cambios.
-
-La integración de resultados requiere supervisión humana y verificación técnica.
-
-Estos flujos de trabajo no se presentan como plataformas autónomas de agentes en producción.
-
-</details>
-
-<details>
-<summary><strong>☁️ Cloud y AI Integration — Ruta tecnológica</strong></summary>
-
-### Cloud Engineering
-
-Docker, AWS, gestión de configuración, despliegue, CI/CD y observabilidad.
-
-### AI Integration
-
-APIs LLM, respuestas estructuradas, tool calling, recuperación documental y evaluación de respuestas.
-
-### Software Architecture
-
-Diseño modular, principios SOLID, modelado del dominio, transacciones, autenticación y autorización.
-
-**Estas competencias se desarrollan de manera progresiva mediante proyectos y prácticas técnicas.**
-
-</details>
-
----
-
-## 🎓 Formación y certificaciones
-
-- **Ingeniería de Software** — Politécnico Grancolombiano, en curso.
-- **Tecnólogo en Análisis y Desarrollo de Software** — SENA.
-- **Certificado Profesional de Ciberseguridad** — Google.
-- **Bootcamp de Inteligencia Artificial (159 h)** — Talento Tech.
-- **Desarrollo Front-End (60 h)** — Universidad de los Andes.
-- **Análisis Exploratorio de Datos en Python** — SENA.
-
----
-
-<div align="center">
-
-## 🤝 Conectemos
-
-**Software Engineering · Backend · Business Automation · AI Integration**
-
-Busco colaborar en proyectos de ingeniería de software, desarrollo backend, integración de sistemas y soluciones empresariales.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omaryesidfonseca/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Repositorios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omar-fonseca)
-
-[![Email](https://img.shields.io/badge/Gmail-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omaryesidfonseca1996@gmail.com)
-
----
-
-### Diseñar con criterio. Implementar con calidad. Verificar antes de entregar.
-
-</div>
+<p align="center">
+  Disponibilidad inmediata en Bogotá: presencial, híbrido o remoto.<br>
+  <a href="https://www.linkedin.com/in/omaryesidfonseca/"><b>Conectemos en LinkedIn</b></a>
+</p>
